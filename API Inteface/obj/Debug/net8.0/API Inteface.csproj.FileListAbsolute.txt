@@ -1,0 +1,17 @@
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\bin\Debug\net8.0\API Inteface.deps.json
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\bin\Debug\net8.0\API Inteface.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\bin\Debug\net8.0\API Inteface.pdb
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\bin\Debug\net8.0\Model.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\bin\Debug\net8.0\ViewModel.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\bin\Debug\net8.0\Model.pdb
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\bin\Debug\net8.0\ViewModel.pdb
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\obj\Debug\net8.0\API Inteface.csproj.AssemblyReference.cache
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\obj\Debug\net8.0\API Inteface.GeneratedMSBuildEditorConfig.editorconfig
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\obj\Debug\net8.0\API Inteface.AssemblyInfoInputs.cache
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\obj\Debug\net8.0\API Inteface.AssemblyInfo.cs
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\obj\Debug\net8.0\API Inteface.csproj.CoreCompileInputs.cache
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\obj\Debug\net8.0\API Inte.6E99C53A.Up2Date
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\obj\Debug\net8.0\API Inteface.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\obj\Debug\net8.0\refint\API Inteface.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\obj\Debug\net8.0\API Inteface.pdb
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\API Inteface\obj\Debug\net8.0\ref\API Inteface.dll
