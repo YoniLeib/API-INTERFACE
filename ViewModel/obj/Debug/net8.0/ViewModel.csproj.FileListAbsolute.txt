@@ -1,0 +1,26 @@
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\ViewModel\bin\Debug\net8.0\ViewModel.deps.json
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\ViewModel\bin\Debug\net8.0\ViewModel.dll
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\ViewModel\bin\Debug\net8.0\ViewModel.pdb
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.GeneratedMSBuildEditorConfig.editorconfig
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.AssemblyInfoInputs.cache
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.AssemblyInfo.cs
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.csproj.CoreCompileInputs.cache
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.dll
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\ViewModel\obj\Debug\net8.0\refint\ViewModel.dll
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.pdb
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ref\ViewModel.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.csproj.AssemblyReference.cache
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.GeneratedMSBuildEditorConfig.editorconfig
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.AssemblyInfoInputs.cache
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.AssemblyInfo.cs
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.csproj.CoreCompileInputs.cache
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\obj\Debug\net8.0\refint\ViewModel.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.pdb
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\bin\Debug\net8.0\ViewModel.deps.json
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\bin\Debug\net8.0\ViewModel.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\bin\Debug\net8.0\ViewModel.pdb
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\bin\Debug\net8.0\Model.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\bin\Debug\net8.0\Model.pdb
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ViewModel.csproj.Up2Date
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\ViewModel\obj\Debug\net8.0\ref\ViewModel.dll

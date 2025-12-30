@@ -1,0 +1,30 @@
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.AssemblyInfoInputs.cache
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.AssemblyInfo.cs
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.csproj.CoreCompileInputs.cache
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\bin\Debug\net8.0\YoniWoltProject.deps.json
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\bin\Debug\net8.0\YoniWoltProject.dll
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\bin\Debug\net8.0\YoniWoltProject.pdb
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.dll
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\refint\YoniWoltProject.dll
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.pdb
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\ref\YoniWoltProject.dll
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\bin\Debug\net8.0\Model.dll
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\bin\Debug\net8.0\Model.pdb
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.csproj.AssemblyReference.cache
+D:\לימודים\לימודים יב 2025 2026\פרוייקט הנדסת תכונה\הפרוייקט עצמו WOLT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWolt.2D6CDC67.Up2Date
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\bin\Debug\net8.0\YoniWoltProject.deps.json
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\bin\Debug\net8.0\YoniWoltProject.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\bin\Debug\net8.0\YoniWoltProject.pdb
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\bin\Debug\net8.0\Model.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\bin\Debug\net8.0\Model.pdb
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.csproj.AssemblyReference.cache
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.GeneratedMSBuildEditorConfig.editorconfig
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.AssemblyInfoInputs.cache
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.AssemblyInfo.cs
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.csproj.CoreCompileInputs.cache
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWolt.2D6CDC67.Up2Date
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\refint\YoniWoltProject.dll
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\YoniWoltProject.pdb
+D:\לימודים\לימודים יב 2025 2026\PROJECT\WOLT - THE PROJECT\YoniWoltProject\YoniWoltProject\obj\Debug\net8.0\ref\YoniWoltProject.dll
